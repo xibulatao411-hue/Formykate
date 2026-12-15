@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Story I'd Choose Again</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="lockScreen" class="screen lock-screen">
+    <div class="lock-card">
+      <div class="heart">♡</div>
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h1>Just for Kate</h1>
+      <p class="muted">Some things are better opened with a little secret.</p>
+
+      <input type="password" id="passwordInput" placeholder="Enter the password">
+      <button id="unlockButton">Open your letter ♡</button>
+      <p id="errorMessage" class="error"></p>
+      <small>December 8, 2026</small>
+    </div>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <main id="mainContent" class="hidden">
+
+    <header class="hero">
+      <nav>
+        <span class="nav-logo">for kate ♡</span>
+        <span class="nav-date">DECEMBER 8, 2026</span>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE PAGE MADE WITH SINCERITY</p>
+        <h1>The Story I'd<br><span>Choose Again</span></h1>
+        <p class="hero-subtitle">
+          A small reminder that some people are worth knowing,
+          understanding, and choosing with intention.
+        </p>
+        <a href="#letter" class="primary-link">Read my letter <span>↓</span></a>
+      </div>
+
+      <div class="floating-heart heart-one">♡</div>
+      <div class="floating-heart heart-two">✧</div>
+    </header>
+
+    <!-- INTRODUCTION -->
+    <section class="intro section">
+      <p class="eyebrow">DEAR KATE</p>
+      <h2>Some things deserve<br>to be said properly.</h2>
+      <p>
+        I made this little corner of the internet for you.
+        Nothing extravagant, just something personal that
+        carries a few words I genuinely want you to know.
+      </p>
+    </section>
+
+    <!-- THREE PHOTOS -->
+    <section class="photos section" id="photos">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW LITTLE DETAILS</p>
+        <h2>Three little moments</h2>
+        <p>Tap each photo to open a little message.</p>
+      </div>
+
+      <div class="photo-grid">
+        <button class="photo-card" data-photo="0">
+          <img src="photo1.jpg" alt="Photo one">
+          <span>01 · A little reminder</span>
+        </button>
+
+        <button class="photo-card" data-photo="1">
+          <img src="photo2.jpg" alt="Photo two">
+          <span>02 · Something genuine</span>
+        </button>
+
+        <button class="photo-card" data-photo="2">
+          <img src="photo3.jpg" alt="Photo three">
+          <span>03 · Just because</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- PHOTO MESSAGE MODAL -->
+    <div id="photoModal" class="modal hidden">
+      <div class="modal-content">
+        <button id="closeModal" class="close-button" aria-label="Close">×</button>
+        <p class="eyebrow">A MESSAGE FOR YOU</p>
+        <h2 id="modalTitle">For Kate</h2>
+        <p id="modalMessage"></p>
+      </div>
+    </div>
+
+    <!-- MUSIC -->
+    <section class="music section">
+      <div class="section-heading">
+        <p class="eyebrow">PRESS PLAY</p>
+        <h2>Our Little Soundtrack</h2>
+        <p>Three songs with little feelings behind them.</p>
+      </div>
+
+      <div class="song-list">
+        <a class="song-card" href="https://open.spotify.com/track/1HNkqx9Ahdgi1Ixy2xkKkL" target="_blank" rel="noopener">
+          <div class="song-icon">♫</div>
+          <div class="song-info">
+            <h3>Photograph</h3>
+            <p>Ed Sheeran</p>
+          </div>
+          <span class="play-icon">▶</span>
+        </a>
+
+        <a class="song-card" href="https://open.spotify.com/track/6eKHCmxDHVwHSfypWncGaC" target="_blank" rel="noopener">
+          <div class="song-icon">♫</div>
+          <div class="song-info">
+            <h3>Peace</h3>
+            <p>Bruno Major</p>
+          </div>
+          <span class="play-icon">▶</span>
+        </a>
+
+        <a class="song-card" href="https://open.spotify.com/track/0wfnEetPwlLHmnzhRXvPuk" target="_blank" rel="noopener">
+          <div class="song-icon">♫</div>
+          <div class="song-info">
+            <h3>Place We Won't Walk</h3>
+            <p>Bruno Major</p>
+          </div>
+          <span class="play-icon">▶</span>
+        </a>
+      </div>
+      <p class="small-note">Songs will open in Spotify.</p>
+    </section>
+
+    <!-- COUNTER -->
+    <section class="counter-section section">
+      <p class="eyebrow">SINCE DECEMBER 8, 2026</p>
+      <h2>A little time, a genuine intention.</h2>
+      <p class="counter-caption">Time since this little page began.</p>
+
+      <div class="counter-grid">
+        <div class="counter-box">
+          <strong id="days">0</strong>
+          <span>DAYS</span>
+        </div>
+        <div class="counter-box">
+          <strong id="hours">0</strong>
+          <span>HOURS</span>
+        </div>
+        <div class="counter-box">
+          <strong id="minutes">0</strong>
+          <span>MINUTES</span>
+        </div>
+        <div class="counter-box">
+          <strong id="seconds">0</strong>
+          <span>SECONDS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 365 REASONS -->
+    <section class="reasons section">
+      <p class="eyebrow">A YEAR'S WORTH OF KIND WORDS</p>
+      <h2>365 Reasons You're Special</h2>
+      <p class="reason-intro">
+        One little reason at a time. No need to rush through them.
+      </p>
+
+      <div class="reason-card">
+        <span id="reasonNumber">REASON 001 OF 365</span>
+        <p id="reasonText">Your presence makes ordinary conversations feel meaningful.</p>
+        <button id="nextReason">Give me another reason ♡</button>
+      </div>
+    </section>
+
+    <!-- FUTURE -->
+    <section class="future section">
+      <p class="eyebrow">NO RUSH, NO PRESSURE</p>
+      <h2>Things I'd Love to Experience</h2>
+      <div class="future-list">
+        <p>♡ Getting to know you more, one conversation at a time.</p>
+        <p>♡ Learning about the little things that make you happy.</p>
+        <p>♡ Supporting your dreams and celebrating your progress.</p>
+        <p>♡ Making time for meaningful conversations.</p>
+        <p>♡ Building something genuine, at a pace we're both comfortable with.</p>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-section section" id="letter">
+      <div class="letter-paper">
+        <p class="eyebrow">A LETTER FROM ME TO YOU</p>
+        <h2>Dear Kate,</h2>
+
+        <p>
+          I want you to know that my intentions with you are sincere.
+          I don't want to rush anything or make you feel like you have
+          to figure everything out right away. I genuinely want to
+          get to know you better and court you properly, with respect
+          and consistency.
+        </p>
+
+        <p>
+          I admire you, and that's something I don't want to keep
+          expressing through words alone. I want my actions to show
+          that I'm serious about getting to know you. I understand
+          that trust takes time, and I'm willing to be patient with
+          that process.
+        </p>
+
+        <p>
+          I'm also sorry if I've been a little busy lately. I've been
+          dealing with a big problem, and there were moments when I
+          couldn't give as much time as I wanted to. But please don't
+          mistake that for a lack of interest. It doesn't change the
+          sincerity of what I feel or the intentions I have toward you.
+        </p>
+
+        <p>
+          I want to be someone who listens, understands, respects
+          your boundaries, and makes you feel comfortable. I won't
+          ask you to rush your feelings or give me an answer before
+          you're ready. I just want the chance to show you, through
+          time and effort, that I mean what I say.
+        </p>
+
+        <p>
+          Whatever pace feels right for you, I'll respect it.
+          I hope we can keep learning about each other and let
+          things grow naturally. No pressure, just honesty,
+          patience, and genuine intentions.
+        </p>
+
+        <p class="signature">Sincerely,<br><span>Xi ♡</span></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♡</div>
+      <h2>Made with sincerity.</h2>
+      <p>For Kate · December 8, 2026</p>
+      <small>The Story I'd Choose Again</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
